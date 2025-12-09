@@ -1,0 +1,30 @@
+Instructions -
+
+- Link For Downloading Apk - https://expo.dev/accounts/shivam06071998/projects/Assignment/builds/7ddf7ca2-e2e5-42f0-9a19-71ea5de0a702
+
+Then run this Command
+
+- npx expo start --dev-client ,
+
+Packages used
+
+- For Navigation
+
+"@react-navigation/native": "^7.1.25",
+"@react-navigation/native-stack": "^7.8.6",
+
+These are Depdependencies
+"@react-navigation/elements": "^2.9.2",
+"react-native-reanimated": "~4.1.1",
+
+- For Video Player
+
+  "expo-video": "~3.0.15",
+
+- For Notification
+
+  "expo-notifications": "~0.32.14",
+
+
+- Note
+  This Appliction only Works in Real Mobile Devices not on Emulator
