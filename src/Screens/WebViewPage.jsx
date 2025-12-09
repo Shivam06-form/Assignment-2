@@ -11,7 +11,9 @@ const WebViewPage = () => {
     <SafeAreaView style={{ flex: 1, backgroundColor: "white" }}>
       <View style={{ flex: 1 }}>
         <WebView
-          source={{ uri: "https://reactnative.dev/" }}
+          originWhitelist={["*"]}
+          mixedContentMode="always"
+          source={{ uri: "https://reactnative.dev" }}
           onLoadEnd={() => {
             console.log("PAGE FINISHED LOADING");
             scheduleNotificationHandler({

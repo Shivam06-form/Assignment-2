@@ -29,6 +29,7 @@ const VideoPlayer = () => {
         resizeMode="contain"
         style={{ width: "100%", height: "90%" }}
         isMuted={isMuted} // toggle mute
+        
       />
       <Pressable
         style={styles.toggleButton}
